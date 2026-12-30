@@ -39,10 +39,16 @@ htmlcov/
 venv/
 ENV/
 env/
+environment.lock*.yml
 
 # Model checkpoints & weights (keep folder with .gitkeep)
 checkpoints/*
 !checkpoints/.gitkeep
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
 
 # Notebooks & editors
 .ipynb_checkpoints/
