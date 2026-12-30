@@ -1,0 +1,10 @@
+text,label
+この商品はとても良かった。,positive
+品質が素晴らしいです。,positive
+とても満足しています。,positive
+これは最悪の商品でした。,negative
+品質が悪くて不満です。,negative
+購入を後悔しています。,negative
+普通の商品だと思います。,neutral
+特に良くも悪くもありません。,neutral
+値段相応の商品でした。,neutral
