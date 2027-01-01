@@ -68,3 +68,6 @@ Thumbs.db
 !.env.example
 *.pem
 *.key
+
+# Local policy drafts
+docs/tabAK_development_policy_*.md
